@@ -1,5 +1,7 @@
 # animal_care_stock
 
+Work - 50% Done
+
 A new Flutter project.
 
 ## Getting Started
